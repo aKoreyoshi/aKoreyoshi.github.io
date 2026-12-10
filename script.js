@@ -3,7 +3,7 @@
 // =========================================================================
 const STUDIO_CONFIG = {
   brandName: "Koreyoshi",
-  fiverrUrl: "https://www.fiverr.com/",          // Replace with your Fiverr profile URL once created
+  fiverrUrl: "https://www.fiverr.com/akoreyoshi",
   githubUrl: "https://github.com/aKoreyoshi/",
   contactEmail: "koreyoshiccm@163.com",
 };
