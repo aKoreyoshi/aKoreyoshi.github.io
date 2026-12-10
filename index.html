@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Koreyoshi | Workflow &amp; AI Automation Engineer (n8n, Python &amp; APIs)</title>
+  <meta name="description" content="Software-engineering-backed n8n workflow automation, Python data pipelines, and AI web app deployment. Fast turnaround, clean error handling, zero no-code spaghetti." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#" class="brand">
+        <span class="brand-dot"></span>
+        <span id="brand-name">Koreyoshi</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#live-tool">Live Tool</a>
+        <a href="#cases">Blueprints</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact" class="btn btn-sm btn-primary">Hire Me</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="status-pill">
+            <span class="pulse-dot"></span>
+            Available for Freelance Projects &middot; 24–48h Turnaround
+          </div>
+          <h1>Reliable <span class="accent">n8n, Python &amp; AI</span> Automations Built Like Real Software.</h1>
+          <p class="hero-sub">
+            I help founders, agencies, and small businesses eliminate repetitive manual operations—connecting APIs, LLMs, spreadsheets, and CRMs with proper error handling, retries, and clean code.
+          </p>
+          <div class="hero-actions">
+            <a href="#live-tool" class="btn btn-primary">Try Live Mini-Tool</a>
+            <a href="#cases" class="btn btn-ghost">Inspect Blueprints</a>
+          </div>
+          <div class="trust-bar">
+            <span><strong>CS / Software Engineering</strong> Background</span>
+            <span><strong>Zero Fragile</strong> No-Code Spaghetti</span>
+            <span><strong>Self-Hosted</strong> n8n &amp; Python Ready</span>
+          </div>
+        </div>
+
+        <div class="hero-card" aria-label="Example Automation Pipeline">
+          <div class="terminal-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="terminal-title">workflow://lead-qualifier-v2.json</span>
+          </div>
+          <div class="flow-diagram">
+            <div class="flow-node">
+              <div class="node-tag">TRIGGER</div>
+              <div class="node-title">Webhook / Form Intake</div>
+              <div class="node-meta">POST /api/leads &middot; JSON validated</div>
+            </div>
+            <div class="flow-arrow">&darr;</div>
+            <div class="flow-node">
+              <div class="node-tag tag-code">CODE NODE</div>
+              <div class="node-title">Deduplicate &amp; Normalize</div>
+              <div class="node-meta">Email check &middot; Domain extract &middot; Retry guard</div>
+            </div>
+            <div class="flow-arrow">&darr;</div>
+            <div class="flow-node">
+              <div class="node-tag tag-ai">AI AGENT</div>
+              <div class="node-title">LLM Intent Scoring &amp; Draft</div>
+              <div class="node-meta">Structured JSON &middot; Confidence score 0–100</div>
+            </div>
+            <div class="flow-arrow">&darr;</div>
+            <div class="flow-node node-final">
+              <div class="node-tag tag-out">ACTIONS</div>
+              <div class="node-title">CRM + Google Sheets + Slack Alert</div>
+              <div class="node-meta">Runs 24/7 &middot; Logs failures automatically</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">WHAT I BUILD</p>
+          <h2>Three Focused Ways I Save You Hours Every Week</h2>
+        </div>
+        <div class="cards-3">
+          <article class="card card-featured">
+            <div class="card-badge">Core Specialty</div>
+            <h3>n8n &amp; AI Workflow Automation</h3>
+            <p>End-to-end automated pipelines connecting OpenAI/Claude, Google Sheets, Airtable, Notion, HubSpot, Slack, and custom webhooks.</p>
+            <ul class="check-list">
+              <li>Custom JS / Python code nodes for messy edge cases</li>
+              <li>Self-hosted n8n Docker setup (cut SaaS bills by 80%)</li>
+              <li>Built-in error workflows, retries &amp; webhook security</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="card-badge badge-muted">Fast Turnaround</div>
+            <h3>Python Data Pipelines &amp; Scripts</h3>
+            <p>Turn messy CSVs, spreadsheets, PDFs, or public web directories into clean, structured datasets and automated reports.</p>
+            <ul class="check-list">
+              <li>Lead list cleaning, deduplication &amp; enrichment</li>
+              <li>Scheduled reporting &amp; multi-file Excel/CSV merging</li>
+              <li>One-click standalone scripts with clear run guides</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="card-badge badge-muted">Rescue &amp; Ship</div>
+            <h3>AI App Bug Rescue &amp; Deployment</h3>
+            <p>Stuck at 80% with a Cursor, Bolt, or Lovable prototype? I debug broken APIs, fix auth/webhook errors, and deploy cleanly to production.</p>
+            <ul class="check-list">
+              <li>Fix broken webhooks, CORS, and env configurations</li>
+              <li>Clean deployment to Vercel, Cloudflare, or VPS</li>
+              <li>Clear walkthrough of every change made</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Live Interactive Mini-Tool -->
+    <section id="live-tool" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">INTERACTIVE DEMO &middot; 100% CLIENT-SIDE</p>
+          <h2>Free Lead CSV Cleaner &amp; n8n Webhook Payload Tester</h2>
+          <p class="section-desc">
+            Try a real browser-based automation utility right here. Your data never leaves your browser. Paste messy CSV rows below to clean duplicates, validate emails, score business domains, and export a clean CSV or n8n-ready JSON payload.
+          </p>
+        </div>
+
+        <div class="tool-shell">
+          <div class="tool-controls">
+            <div class="tool-left-actions">
+              <button type="button" id="btn-load-sample" class="btn btn-sm btn-ghost">Load Messy Sample Data</button>
+              <button type="button" id="btn-clear" class="btn btn-sm btn-ghost">Clear</button>
+            </div>
+            <div class="tool-right-actions">
+              <button type="button" id="btn-run-clean" class="btn btn-sm btn-primary">Run Cleaner &amp; Score Leads</button>
+            </div>
+          </div>
+
+          <div class="tool-grid">
+            <div class="tool-pane">
+              <label for="csv-input" class="pane-label">1. Raw Messy CSV Input (name, email, company, notes)</label>
+              <textarea id="csv-input" rows="10" placeholder="name,email,company,notes&#10;Jane Doe, JANE@ACME.IO , acme corp, Need n8n setup urgently"></textarea>
+            </div>
+
+            <div class="tool-pane">
+              <div class="pane-header">
+                <span class="pane-label">2. Cleaned Output &amp; Audit Summary</span>
+                <div class="output-tabs">
+                  <button type="button" class="tab-btn active" data-tab="table">Table View</button>
+                  <button type="button" class="tab-btn" data-tab="json">n8n JSON Payload</button>
+                </div>
+              </div>
+
+              <div class="stats-strip" id="tool-stats">
+                <div class="stat-box"><span class="stat-num" id="stat-total">0</span><span class="stat-lbl">Raw Rows</span></div>
+                <div class="stat-box"><span class="stat-num stat-ok" id="stat-valid">0</span><span class="stat-lbl">Clean Valid</span></div>
+                <div class="stat-box"><span class="stat-num stat-warn" id="stat-dupes">0</span><span class="stat-lbl">Duplicates Cut</span></div>
+                <div class="stat-box"><span class="stat-num stat-err" id="stat-invalid">0</span><span class="stat-lbl">Invalid Email</span></div>
+              </div>
+
+              <div id="tab-table" class="output-panel">
+                <div class="table-wrap">
+                  <table id="result-table">
+                    <thead>
+                      <tr>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Company</th>
+                        <th>Priority</th>
+                        <th>Score</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr><td colspan="5" class="empty-cell">Click "Load Messy Sample Data" then "Run Cleaner" to test.</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+
+              <div id="tab-json" class="output-panel hidden">
+                <pre id="json-output" class="code-box">// Clean leads first to generate an n8n-ready webhook JSON payload.</pre>
+              </div>
+
+              <div class="export-bar">
+                <button type="button" id="btn-download-csv" class="btn btn-sm btn-ghost" disabled>Download Clean CSV</button>
+                <button type="button" id="btn-copy-json" class="btn btn-sm btn-ghost" disabled>Copy n8n JSON</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Case Studies / Blueprints -->
+    <section id="cases" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">ARCHITECTURE BLUEPRINTS</p>
+          <h2>Sample Deliverables You Can Inspect</h2>
+        </div>
+
+        <div class="blueprint-list">
+          <article class="blueprint-card">
+            <div class="bp-meta">BLUEPRINT 01 &middot; N8N + LLM + SLACK / SHEETS</div>
+            <h3>AI Lead Qualification &amp; Instant CRM Routing Workflow</h3>
+            <p>
+              Replaces manual inbox triage for agencies and SaaS teams. Incoming form/webhook leads are deduplicated via a JavaScript code node, scored by an LLM using strict JSON schema output, logged into Google Sheets, and routed to Slack with a drafted reply if score &ge; 70.
+            </p>
+            <div class="bp-tags">
+              <span>n8n Webhook</span>
+              <span>Custom JS Code Node</span>
+              <span>OpenAI / OpenRouter</span>
+              <span>Error Fallback Handler</span>
+            </div>
+            <div class="bp-result">
+              <strong>Deliverable Included:</strong> Importable <code>.json</code> blueprint + setup walkthrough + 7-day post-launch bug support.
+            </div>
+          </article>
+
+          <article class="blueprint-card">
+            <div class="bp-meta">BLUEPRINT 02 &middot; PYTHON AUTOMATION SCRIPT</div>
+            <h3>Zero-Dependency Messy CSV Cleaner &amp; Executive HTML Reporter</h3>
+            <p>
+              Built for e-commerce operators and sales teams drowning in multi-source spreadsheets. Automatically merges files, strips formatting errors, removes duplicate contacts, classifies high-priority accounts, and outputs both a CRM-ready CSV and a clean management summary report.
+            </p>
+            <div class="bp-tags">
+              <span>Python 3</span>
+              <span>Data Deduplication</span>
+              <span>Automated HTML Report</span>
+              <span>Windows / Mac Ready</span>
+            </div>
+            <div class="bp-result">
+              <strong>Result:</strong> Cuts 2 hours of weekly spreadsheet cleanup down to a 2-second script run.
+            </div>
+          </article>
+
+          <article class="blueprint-card">
+            <div class="bp-meta">BLUEPRINT 03 &middot; AI MVP RESCUE &amp; DEPLOYMENT</div>
+            <h3>From Broken Prototype to Production Web App + Working Webhooks</h3>
+            <p>
+              Audits AI-generated repositories (Cursor, Bolt, Lovable, v0), resolves dependency conflicts, repairs broken API authentication and environment variables, and deploys to Vercel, Cloudflare Pages, or Docker VPS with clean documentation.
+            </p>
+            <div class="bp-tags">
+              <span>API Debugging</span>
+              <span>Webhook &amp; CORS Fix</span>
+              <span>GitHub / Vercel / Docker</span>
+              <span>Security Sanity Check</span>
+            </div>
+            <div class="bp-result">
+              <strong>Deliverable Included:</strong> Clean PR / repo handoff + live deployed URL + plain-English changelog.
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">TRANSPARENT STARTER PACKAGES</p>
+          <h2>Fixed-Scope Pricing. Zero Surprises.</h2>
+        </div>
+
+        <div class="cards-3">
+          <article class="card pricing-card">
+            <h3>Starter Fix / Script</h3>
+            <div class="price">$45 <span>/ project</span></div>
+            <p class="price-note">Best for single pain points &amp; quick wins</p>
+            <ul class="check-list">
+              <li>1 simple n8n workflow (up to 5 nodes) OR 1 Python data script</li>
+              <li>OR fix 1 specific API / deployment bug</li>
+              <li>2-day delivery &middot; 1 revision included</li>
+            </ul>
+            <a href="#contact" class="btn btn-ghost btn-block">Request Starter Scope</a>
+          </article>
+
+          <article class="card pricing-card card-featured">
+            <div class="card-badge">Most Popular</div>
+            <h3>AI Workflow System</h3>
+            <div class="price">$180 <span>/ project</span></div>
+            <p class="price-note">End-to-end business automation with AI</p>
+            <ul class="check-list">
+              <li>Complete n8n / Make pipeline (up to 15 nodes)</li>
+              <li>Custom JS/Python code nodes + LLM integration</li>
+              <li>Error notifications, retry logic &amp; test run</li>
+              <li>4-day delivery &middot; Loom/doc walkthrough</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary btn-block">Start This Project</a>
+          </article>
+
+          <article class="card pricing-card">
+            <h3>Custom Multi-System</h3>
+            <div class="price">$450+ <span>/ project</span></div>
+            <p class="price-note">Production automation infrastructure</p>
+            <ul class="check-list">
+              <li>Self-hosted Docker n8n setup + SSL security</li>
+              <li>Multi-app CRM, database &amp; AI agent workflows</li>
+              <li>Custom scraping/API middleware &amp; monitoring</li>
+              <li>14-day post-launch support included</li>
+            </ul>
+            <a href="#contact" class="btn btn-ghost btn-block">Discuss Requirements</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="container contact-box">
+        <div>
+          <p class="eyebrow">READY TO AUTOMATE?</p>
+          <h2>Send Your Workflow Bottleneck — Get a Clear Plan Within 12 Hours</h2>
+          <p class="section-desc">
+            Tell me what tools you currently use (e.g., Google Sheets, Slack, HubSpot, OpenAI, custom CSVs) and what manual task you want gone. I will reply with a plain-English architecture plan and a fixed quote before you spend a dollar.
+          </p>
+        </div>
+        <div class="contact-links">
+          <a id="link-fiverr" href="https://www.fiverr.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-block">Order Safely on Fiverr</a>
+          <a id="link-github" href="https://github.com/aKoreyoshi/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-block">View Code on GitHub</a>
+          <a id="link-email" href="mailto:Koreyoshiccm@163.com" class="btn btn-ghost btn-block">Email Me Directly</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span id="footer-copy">&copy; 2026 Koreyoshi &middot; Built with clean HTML/CSS/JS</span>
+      <span>n8n &middot; Python &middot; API Integrations &middot; AI App Deployment</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
