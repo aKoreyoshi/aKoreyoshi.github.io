@@ -5,7 +5,7 @@ const STUDIO_CONFIG = {
   brandName: "Koreyoshi",
   fiverrUrl: "https://www.fiverr.com/",          // Replace with your Fiverr profile URL once created
   githubUrl: "https://github.com/aKoreyoshi/",
-  contactEmail: "Koreyoshiccm@163.com",
+  contactEmail: "koreyoshiccm@163.com",
 };
 
 // Apply profile config
